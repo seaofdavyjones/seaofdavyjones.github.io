@@ -1,6 +1,6 @@
 {
-    "versao": "1.0.4",
-    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.4/DavisOfJones_Jogo.zip",
-    "noticias": "Versao 1.0.4 - Navios de IA (NPC) agora balancam e andam igual ao seu navio, inclusive os NPCs online do servidor (lisos e suaves, sem o giro travado). Velocidades dos navios Elite reajustadas para uma progressao mais equilibrada do Elite 1 ao 27.",
-    "tamanho": 121176527
+    "versao": "1.0.5",
+    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.5/DavisOfJones_Jogo.zip",
+    "noticias": "Versao 1.0.5 - Guildas com no maximo 50 jogadores, taxa diaria do cofre (2, 5 ou 10%) e ranking por XP. Bonus das ilhas rebalanceados. Alcance novo (canhoes +1, NPCs 10, boss e Almirante atiram em sequencia). Conserto a cada 1 segundo. Mapas menores. Viagem rapida na Loja e no Leilao. Brilhos com premios novos.",
+    "tamanho": 121178204
 }
