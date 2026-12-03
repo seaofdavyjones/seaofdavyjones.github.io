@@ -1,6 +1,6 @@
 {
-    "versao": "1.0.5",
-    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.5/DavisOfJones_Jogo.zip",
-    "noticias": "Versao 1.0.5 - Guildas com no maximo 50 jogadores, taxa diaria do cofre (2, 5 ou 10%) e ranking por XP. Bonus das ilhas rebalanceados. Alcance novo (canhoes +1, NPCs 10, boss e Almirante atiram em sequencia). Conserto a cada 1 segundo. Mapas menores. Viagem rapida na Loja e no Leilao. Brilhos com premios novos.",
-    "tamanho": 121178204
+    "versao": "1.0.6",
+    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.6/DavisOfJones_Jogo.zip",
+    "noticias": "Versao 1.0.6 - Polvora, Escudo, Olho de Aguia, Chuva de Estilhacos e Viagem rapida sairam da Loja e agora sao do Leilao. Leilao com aba de GANHADORES. Precos novos de foguetes, espiao, pedra e velas. Teste Pirata mais puxado do Mapa 6 em diante. Monstros renascem na hora em outro lugar. Nomes e barras sempre do mesmo tamanho em qualquer zoom. Trocar de navio nao recarrega mais o mapa.",
+    "tamanho": 121179736
 }
