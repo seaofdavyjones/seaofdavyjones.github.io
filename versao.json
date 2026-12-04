@@ -1,6 +1,6 @@
 {
     "versao": "1.0.9",
     "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.9/DavisOfJones_Jogo.zip",
-    "noticias": "Versao 1.0.9 - Boneco de Neve Sombrio: 5 milhoes de vida (era 10), 500 mil de ouro, 300 mil perolas e 120 de Mojo no pote. Ele agora procura alvo na mesma distancia em que atira (12 casas, igual a sua): nao da mais para atirar de longe sem ele reagir.",
-    "tamanho": 120427385
+    "noticias": "Versao 1.0.9 - Boneco de Neve Sombrio: 5 milhoes de vida (era 10), dano 2.000 a 2.500 e recarga de 6 segundos, 500 mil de ouro, 300 mil perolas e 120 de Mojo no pote. Ele agora procura alvo na mesma distancia em que atira (12 casas, igual a sua). BOSSES e ALMIRANTES agora focam no jogador MAIS PERTO e so trocam de alvo quando ele sai do alcance (antes davam um tiro em cada, em sequencia).",
+    "tamanho": 120427505
 }
