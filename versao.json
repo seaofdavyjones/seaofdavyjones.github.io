@@ -1,6 +1,6 @@
 {
-    "versao": "1.0.8",
-    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.8/DavisOfJones_Jogo.zip",
-    "noticias": "Versao 1.0.8 - Caldeirao de Aruba refeito: entraram Bala curativa, Cristal, Arpao de elite e Foguete; a Pedra de velocidade saiu e a lista agora e sempre a mesma. NATAL: o Boneco de Neve passou de 30 para 10 milhoes de vida com as recompensas na mesma proporcao, agora NEVA em todos os mapas com o evento ligado, a Bola de Neve ficou com 85 de dano e x1,5 nos NPCs do Natal, e Polvora, Escudo, Olho de Aguia e Chuva de Estilhacos voltaram ao Mercado de Evento com limite de compra. Nomes e barras voltam a acompanhar o zoom de leve. Acabou o limite de 2 contas por IP.",
-    "tamanho": 120427191
+    "versao": "1.0.9",
+    "arquivo": "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v1.0.9/DavisOfJones_Jogo.zip",
+    "noticias": "Versao 1.0.9 - Boneco de Neve Sombrio: 5 milhoes de vida (era 10), 500 mil de ouro, 300 mil perolas e 120 de Mojo no pote. Ele agora procura alvo na mesma distancia em que atira (12 casas, igual a sua): nao da mais para atirar de longe sem ele reagir.",
+    "tamanho": 120427385
 }
