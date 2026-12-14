@@ -270,7 +270,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
    =================================================================== */
 const CONFIG = {
   // link do launcher no GitHub (já está certo)
-  launcher: "https://github.com/seaofdavyjones/davis-of-jones/releases/latest/download/DavisOfJones_Launcher.zip",
+  // 14/12: "latest" aponta para a v1.1.3, que NAO tem o launcher anexado -> dava 404.
+  // Apontando para a ultima release que tem o arquivo. Quando o launcher novo subir na v1.1.3,
+  // pode voltar para .../releases/latest/download/DavisOfJones_Launcher.zip
+  launcher: "https://github.com/seaofdavyjones/davis-of-jones/releases/download/v2.5.20/DavisOfJones_Launcher.zip",
   // sua chave PIX (e-mail, CPF, celular ou chave aleatória)
   pix: "SUA-CHAVE-PIX-AQUI",
   // WhatsApp com DDI+DDD, só números (ex.: 5511999998888). Deixe "" para não usar.
