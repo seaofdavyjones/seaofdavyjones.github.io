@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Davis of Jones</title>
-<meta name="description" content="Davis of Jones — jogo de batalhas navais pirata. Baixe grátis, domine os mares, guildas, eventos e chefes.">
+<title>Sea of Jones</title>
+<meta name="description" content="Sea of Jones — jogo de batalhas navais pirata. Baixe grátis, domine os mares, guildas, eventos e chefes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cinzel:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -114,7 +114,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#inicio">Davis of Jones</a>
+    <a class="brand" href="#inicio"><img src="img/logo.png" alt="Sea of Jones" style="height:40px;width:auto;display:block"></a>
     <nav>
       <a href="#baixar">Baixar</a>
       <a href="#novidades" class="hide-m">Novidades</a>
@@ -128,14 +128,14 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="hero">
     <div class="wrap">
       <div>
-        <h1>Davis of Jones</h1>
+        <h1>Sea of Jones</h1>
         <p class="lead">Comande seu navio, afunde piratas, enfrente chefes lendários e domine as ilhas de guerra com a sua guilda. Grátis para jogar.</p>
         <div class="cta">
           <a class="btn" id="btnBaixar" href="#">⬇ Baixar o jogo</a>
         </div>
         <p class="note">Windows 10/11 · o launcher baixa e atualiza o jogo sozinho.</p>
       </div>
-      <img class="banner" src="img/banner.jpg" alt="Davis of Jones">
+      <img class="banner" src="img/banner.jpg" alt="Sea of Jones — The Sea Serpent">
     </div>
   </div>
 
@@ -219,7 +219,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <h2>Regras e dúvidas</h2>
       <p class="sub">Leia antes de comprar.</p>
       <details open><summary>O que eu estou comprando?</summary>
-        <p>Itens virtuais (pérolas e itens) para usar dentro do jogo Davis of Jones. Eles não têm valor em dinheiro, não podem ser trocados por dinheiro e ficam na conta informada na compra.</p></details>
+        <p>Itens virtuais (pérolas e itens) para usar dentro do jogo Sea of Jones. Eles não têm valor em dinheiro, não podem ser trocados por dinheiro e ficam na conta informada na compra.</p></details>
       <details><summary>Em quanto tempo recebo?</summary>
         <p>A entrega é feita por um administrador depois que o comprovante é conferido, normalmente no mesmo dia. Mande o comprovante e o <b>nome exato da sua conta</b> pelo contato da compra.</p></details>
       <details><summary>Tem reembolso?</summary>
@@ -240,7 +240,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="ano"></span> Davis of Jones</span>
+    <span>© <span id="ano"></span> Sea of Jones</span>
     <span id="contatos"></span>
   </div>
 </footer>
@@ -328,7 +328,7 @@ function abrir(p) {
 function fechar() { document.getElementById("modal").classList.remove("open"); }
 function atualizarEnvio() {
   const nick = document.getElementById("nick").value.trim() || "(meu nome no jogo)";
-  const msg = `Olá! Comprei ${atual.qtd} (${brl(atual.preco)}) no Davis of Jones. Meu nome no jogo: ${nick}. Segue o comprovante do PIX.`;
+  const msg = `Olá! Comprei ${atual.qtd} (${brl(atual.preco)}) no Sea of Jones. Meu nome no jogo: ${nick}. Segue o comprovante do PIX.`;
   const a = document.getElementById("mEnviar");
   if (CONFIG.whatsapp) a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
   else if (CONFIG.discord) a.href = CONFIG.discord;
